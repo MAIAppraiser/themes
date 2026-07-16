@@ -1,0 +1,27 @@
+# Claude Night — soft dark companion to Claude Parchment.
+# Warm-neutral dark slate; coral accent; muted ANSI for Claude Code.
+name: Claude Night
+accent: "#D08A6C"
+cursor: "#D08A6C"
+background: "#1E1C1A"
+foreground: "#E0D8CC"
+details: darker
+terminal_colors:
+  normal:
+    black: "#3A372F"
+    red: "#C07060"
+    green: "#7A9A78"
+    yellow: "#B0A060"
+    blue: "#6A8AAA"
+    magenta: "#A08098"
+    cyan: "#6A9A96"
+    white: "#A8A098"
+  bright:
+    black: "#5A544C"
+    red: "#D08A6C"
+    green: "#8AAA88"
+    yellow: "#C0B070"
+    blue: "#7A9ABA"
+    magenta: "#B090A8"
+    cyan: "#7AAAA6"
+    white: "#F0E8DC"

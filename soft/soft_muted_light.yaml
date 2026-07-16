@@ -1,0 +1,29 @@
+# Soft Muted Light — low-chroma ANSI for light/gray backgrounds.
+# Avoids neon system blues/pinks that glare on white/light-gray UIs.
+# Works well with Claude Code and other bright TUI tools.
+# settings.toml custom path: soft/soft_muted_light.yaml — see soft/CONFIGURATION.md
+name: Soft Muted Light
+accent: "#6B7C93"
+cursor: "#5A6B7A"
+background: "#F0F1F3"
+foreground: "#3A3F4B"
+details: lighter
+terminal_colors:
+  normal:
+    black: "#4A4F5C"
+    red: "#A85A5A"
+    green: "#5A7A5C"
+    yellow: "#9A7A3A"
+    blue: "#4A6A8A"
+    magenta: "#7A5A7A"
+    cyan: "#4A7A7A"
+    white: "#8A8F9A"
+  bright:
+    black: "#6A6F7C"
+    red: "#B86A6A"
+    green: "#6A8A6C"
+    yellow: "#AA8A4A"
+    blue: "#5A7A9A"
+    magenta: "#8A6A8A"
+    cyan: "#5A8A8A"
+    white: "#C8CCD4"

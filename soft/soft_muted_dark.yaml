@@ -1,0 +1,30 @@
+# Soft Muted Dark — low-chroma ANSI for dark UIs.
+# Soft slate background; colors stay readable without neon punch.
+# Pair with Soft Muted Light for OS theme sync.
+# settings.toml: theme = { custom = { name = "Soft Muted Dark", path = "soft/soft_muted_dark.yaml" } }
+# See soft/CONFIGURATION.md — do not set theme to the display name string alone.
+name: Soft Muted Dark
+accent: "#8A9BB0"
+cursor: "#9AABBC"
+background: "#1C1E24"
+foreground: "#C8CCD4"
+details: darker
+terminal_colors:
+  normal:
+    black: "#3A3F4B"
+    red: "#C07070"
+    green: "#7A9A7C"
+    yellow: "#B0A060"
+    blue: "#6A8AAA"
+    magenta: "#9A7A9A"
+    cyan: "#6A9A9A"
+    white: "#A8ACB4"
+  bright:
+    black: "#5A5F6C"
+    red: "#D08080"
+    green: "#8AAA8C"
+    yellow: "#C0B070"
+    blue: "#7A9ABA"
+    magenta: "#AA8AAA"
+    cyan: "#7AAAAA"
+    white: "#E0E4EC"

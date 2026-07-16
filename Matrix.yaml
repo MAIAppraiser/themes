@@ -1,0 +1,25 @@
+name: Matrix
+accent: '#00FF41'
+cursor: '#00FF41'
+background: '#0D0208'
+foreground: '#00FF41'
+details: darker
+terminal_colors:
+  bright:
+    black: '#1A1A1A'
+    blue: '#4CC9F0'
+    cyan: '#72EFDD'
+    green: '#7CFF8A'
+    magenta: '#E0AAFF'
+    red: '#FF4D6D'
+    white: '#F1FFF1'
+    yellow: '#D4FF72'
+  normal:
+    black: '#0D0208'
+    blue: '#00B7EB'
+    cyan: '#00FFD1'
+    green: '#00FF41'
+    magenta: '#C77DFF'
+    red: '#C70039'
+    white: '#C7FFC7'
+    yellow: '#99CC00'

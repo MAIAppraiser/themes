@@ -1,0 +1,27 @@
+# Claude Parchment — warm light theme inspired by claude.ai / Claude Code.
+# Soft parchment background, coral accent, muted earth ANSI (not neon).
+name: Claude Parchment
+accent: "#C47A5C"
+cursor: "#C47A5C"
+background: "#F4EFE6"
+foreground: "#3A372F"
+details: lighter
+terminal_colors:
+  normal:
+    black: "#3A372F"
+    red: "#A85A48"
+    green: "#4E7A56"
+    yellow: "#8A6E2E"
+    blue: "#4A6488"
+    magenta: "#7A5870"
+    cyan: "#3E7070"
+    white: "#8A8478"
+  bright:
+    black: "#6B6458"
+    red: "#C47A5C"
+    green: "#649A6C"
+    yellow: "#A88A40"
+    blue: "#5A7A9A"
+    magenta: "#9A7088"
+    cyan: "#5A8A8A"
+    white: "#E8E0D4"
